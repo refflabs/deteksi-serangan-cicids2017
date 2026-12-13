@@ -1,0 +1,25 @@
+# Python dan virtual environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment dan kredensial
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.ppk
+*credentials*.json
+*secret*
+
+# Arsip dan backup
+*.zip
+*.bak
+backup/
+backups/
+_backup*/
